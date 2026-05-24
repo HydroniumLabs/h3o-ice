@@ -1,6 +1,6 @@
 [package]
 name = "h3o-ice"
-version = "0.1.7"
+version = "0.1.8"
 authors = ["Sylvain Laperche <sylvain.laperche@gmail.com>"]
 edition = "2024"
 description = "Frozen{Map,Set} for H3 cells, based on finite state transducers."
@@ -25,7 +25,7 @@ pre-release-replacements = [
 
 [dependencies]
 either = { version = "1.0", default-features = false }
-h3o = { version = "0.9", default-features = false, features = ["std"] }
+h3o = { version = "0.10", default-features = false, features = ["std"] }
 fst = { version = "0.4", default-features = false }
 
 [dev-dependencies]
